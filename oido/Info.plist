@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.tu-jarvis.oido</string>
+<key>CFBundleName</key><string>__NOMBRE__</string>
+<key>CFBundleDisplayName</key><string>__NOMBRE__</string>
+<key>CFBundleExecutable</key><string>jarvis-oido</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>LSUIElement</key><true/>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>NSMicrophoneUsageDescription</key><string>__NOMBRE__ usa el micrófono para escuchar lo que le pidas.</string>
+<key>NSCalendarsFullAccessUsageDescription</key><string>__NOMBRE__ lee tu agenda y anota lo que le pidas.</string>
+<key>NSCalendarsUsageDescription</key><string>__NOMBRE__ lee tu agenda y anota lo que le pidas.</string>
+<key>NSContactsUsageDescription</key><string>__NOMBRE__ busca en tus Contactos el teléfono o el correo de la persona que le pidas.</string>
+</dict></plist>
